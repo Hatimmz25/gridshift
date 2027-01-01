@@ -7,7 +7,7 @@
 
 When should a household store solar energy, buy electricity or draw from its battery? GridShift answers that question for a single day. Supply hourly estimates or explore a synthetic household, compare battery sizes and export the schedule.
 
-[Run locally](#run-locally) · [CSV format](#csv-format) · [Optimization](#optimization) · [Deployment](#deployment) · [Source and license](#source-and-license)
+[Run locally](#run-locally) · [CSV format](#csv-format) · [Optimization](#optimization) · [Deployment](#deployment)
 
 ## Explore the sample day
 
@@ -89,10 +89,6 @@ if ($LASTEXITCODE -eq 0) {
     gh repo edit --homepage $url
 }
 ```
-
-## Source and license
-
-- [systems/dao](systems/dao/README.md) preserves the original Day Ahead Optimizer project by Cees van Beek, snapshot 44ae5355901e1f4fa605be33a49dab03cbfc902c. Its setup.py declares Apache 2.0. See [license text](LICENSE).
 
 ## Home Assistant
 
