@@ -1,6 +1,7 @@
 # GridShift
 
 <!-- demo -->
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gridshift-hm.streamlit.app/) · [**Live Demo**](https://gridshift-hm.streamlit.app/)
 
 **Day-ahead battery scheduling with Python, SciPy and Streamlit**
 
